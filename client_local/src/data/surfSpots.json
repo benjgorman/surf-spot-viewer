@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Fistral Beach",
+    "location": "Newquay",
+    "lat": 50.41,
+    "lon": -5.09,
+    "difficulty": "Intermediate",
+    "description": "A world-famous surf spot known for consistent waves and hosting major surf competitions. Great for intermediate to advanced surfers."
+  },
+  {
+    "id": 2,
+    "name": "Saunton Sands",
+    "location": "Devon",
+    "lat": 51.11,
+    "lon": -4.22,
+    "difficulty": "Beginner",
+    "description": "A long, gentle beach break with a friendly atmosphere. Excellent for beginners and longboarders."
+  },
+  {
+    "id": 3,
+    "name": "Jaws (Peʻahi)",
+    "location": "Maui",
+    "lat": 20.92,
+    "lon": -156.30,
+    "difficulty": "Expert",
+    "description": "One of the largest and heaviest waves in the world. Only suitable for professional big-wave surfers with tow-in support."
+  }
+]

@@ -1,0 +1,187 @@
+[
+  {
+    "id": 1,
+    "name": "Fistral Beach",
+    "location": "Newquay",
+    "lat": 50.41,
+    "lon": -5.09,
+    "difficulty": "Intermediate",
+    "description": "A world-famous surf spot known for consistent waves and hosting major surf competitions. Great for intermediate to advanced surfers."
+  },
+  {
+    "id": 2,
+    "name": "Saunton Sands",
+    "location": "Devon",
+    "lat": 51.11,
+    "lon": -4.22,
+    "difficulty": "Beginner",
+    "description": "A long, gentle beach break with a friendly atmosphere. Excellent for beginners and longboarders."
+  },
+  {
+    "id": 3,
+    "name": "Jaws (Peʻahi)",
+    "location": "Maui",
+    "lat": 20.92,
+    "lon": -156.30,
+    "difficulty": "Expert",
+    "description": "One of the largest and heaviest waves in the world. Only suitable for professional big-wave surfers with tow-in support."
+  },
+
+  {
+    "id": 4,
+    "name": "Bournemouth Beach",
+    "location": "Dorset",
+    "lat": 50.72,
+    "lon": -1.88,
+    "difficulty": "Beginner",
+    "description": "A popular sandy beach offering mellow waves best suited for beginners and casual surfers."
+  },
+  {
+    "id": 5,
+    "name": "Boscombe Beach",
+    "location": "Dorset",
+    "lat": 50.72,
+    "lon": -1.84,
+    "difficulty": "Beginner",
+    "description": "Known for its surf reef project and steady small swells. Good for longboards and newer surfers."
+  },
+  {
+    "id": 6,
+    "name": "Watergate Bay",
+    "location": "Cornwall",
+    "lat": 50.44,
+    "lon": -5.05,
+    "difficulty": "Intermediate",
+    "description": "A wide open beach with powerful peaks at low tide. Popular with intermediate surfers."
+  },
+  {
+    "id": 7,
+    "name": "Lunan Bay",
+    "location": "Scotland",
+    "lat": 56.62,
+    "lon": -2.46,
+    "difficulty": "Intermediate",
+    "description": "A beautiful, spacious beach offering punchy beach breaks ideal for intermediate surfers."
+  },
+
+  {
+    "id": 8,
+    "name": "Waikiki Beach",
+    "location": "Oahu",
+    "lat": 21.28,
+    "lon": -157.83,
+    "difficulty": "Beginner",
+    "description": "One of the most iconic surf locations in the world. Long, gentle waves perfect for beginners and longboarders."
+  },
+  {
+    "id": 9,
+    "name": "Pipeline (Banzai Pipeline)",
+    "location": "Oahu",
+    "lat": 21.66,
+    "lon": -158.05,
+    "difficulty": "Expert",
+    "description": "A legendary, heavy reef break known for its powerful, hollow waves. Suitable only for highly skilled surfers."
+  },
+  {
+    "id": 10,
+    "name": "Waimea Bay",
+    "location": "Oahu",
+    "lat": 21.64,
+    "lon": -158.07,
+    "difficulty": "Expert",
+    "description": "A historic big-wave spot offering huge winter swells. Only for experienced big-wave surfers."
+  },
+  {
+    "id": 11,
+    "name": "Honolua Bay",
+    "location": "Maui",
+    "lat": 21.01,
+    "lon": -156.64,
+    "difficulty": "Intermediate",
+    "description": "A famously clean right-hand point break with long rides. Great for confident intermediates and advanced surfers."
+  },
+
+  {
+    "id": 12,
+    "name": "Tamarindo Beach",
+    "location": "Costa Rica",
+    "lat": 10.30,
+    "lon": -85.84,
+    "difficulty": "Beginner",
+    "description": "One of Costa Rica's most accessible surf towns. Consistent waves and ideal for learning."
+  },
+  {
+    "id": 13,
+    "name": "Playa Hermosa",
+    "location": "Costa Rica",
+    "lat": 9.59,
+    "lon": -84.62,
+    "difficulty": "Advanced",
+    "description": "A fast and powerful beach break known for heavy barrels. Popular with advanced surfers and competitions."
+  },
+  {
+    "id": 14,
+    "name": "Santa Teresa",
+    "location": "Costa Rica",
+    "lat": 9.65,
+    "lon": -85.16,
+    "difficulty": "Intermediate",
+    "description": "A relaxed surf town offering consistent beach breaks. Suitable for a wide range of abilities."
+  },
+
+  {
+    "id": 15,
+    "name": "Hossegor (La Gravière)",
+    "location": "France",
+    "lat": 43.66,
+    "lon": -1.44,
+    "difficulty": "Advanced",
+    "description": "Europe’s premier heavy beach break. Known for hollow barrels and professional competitions."
+  },
+  {
+    "id": 16,
+    "name": "Biarritz – Côte des Basques",
+    "location": "France",
+    "lat": 43.47,
+    "lon": -1.57,
+    "difficulty": "Beginner",
+    "description": "A classic French surf beach perfect for longboarding and beginner-friendly waves."
+  },
+  {
+    "id": 17,
+    "name": "Lacanau",
+    "location": "France",
+    "lat": 44.98,
+    "lon": -1.20,
+    "difficulty": "Intermediate",
+    "description": "A consistent beach break north of Bordeaux, offering fun peaks for intermediate surfers."
+  },
+
+  {
+    "id": 18,
+    "name": "New Brighton Beach",
+    "location": "New Zealand",
+    "lat": -43.50,
+    "lon": 172.73,
+    "difficulty": "Intermediate",
+    "description": "A dependable Canterbury surf spot with shifting sand banks and consistent swells."
+  },
+  {
+    "id": 19,
+    "name": "Trestles (Lower Trestles)",
+    "location": "California",
+    "lat": 33.38,
+    "lon": -117.60,
+    "difficulty": "Intermediate",
+    "description": "A world-class high-performance wave praised for long, rippable walls. Popular with intermediate to advanced surfers."
+  },
+  {
+    "id": 20,
+    "name": "Jeffreys Bay",
+    "location": "South Africa",
+    "lat": -34.04,
+    "lon": 24.93,
+    "difficulty": "Advanced",
+    "description": "One of the longest right-hand point breaks on earth. Known for long rides and iconic point sections."
+  }
+]
